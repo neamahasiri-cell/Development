@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خطة العلاج المستدام — الثانوية الأولى بجازان</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #F0D080;
+  --gold-dark: #8B6914;
+  --bg: #08090D;
+  --surface: #10131A;
+  --surface2: #161B25;
+  --surface3: #1C2130;
+  --border: rgba(201,168,76,0.15);
+  --border2: rgba(255,255,255,0.06);
+  --text: #E4DDD0;
+  --muted: #7A7060;
+  --red: #D94F4F;
+  --orange: #D97A35;
+  --green: #3DBF7A;
+  --teal: #2ABFBF;
+  --blue: #4A90D9;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+font-family: ‘Cairo’, sans-serif;
+background: var(–bg);
+color: var(–text);
+min-height: 100vh;
+}
+
+body::before {
+content:’’;
+position:fixed; inset:0; pointer-events:none; z-index:0;
+background:
+radial-gradient(ellipse 70% 40% at 15% 5%, rgba(201,168,76,0.07) 0%, transparent 65%),
+radial-gradient(ellipse 50% 50% at 85% 95%, rgba(42,191,191,0.04) 0%, transparent 60%);
+}
+
+.wrap { position:relative; z-index:1; max-width:1080px; margin:0 auto; padding:28px 16px 70px; }
+
+/* ═══ HEADER ═══ */
+.header {
+background: linear-gradient(135deg, var(–surface), var(–surface2));
+border: 1px solid var(–border);
+border-radius: 24px;
+padding: 32px 28px 24px;
+margin-bottom: 28px;
+position: relative;
+overflow: hidden;
+text-align: center;
+}
+.header::before {
+content:’’;
+position:absolute; inset:0;
+background: url(“data:image/svg+xml,%3Csvg width=‘60’ height=‘60’ viewBox=‘0 0 60 60’ xmlns=‘http://www.w3.org/2000/svg’%3E%3Cg fill=‘none’ fill-rule=‘evenodd’%3E%3Cg fill=’%23C9A84C’ fill-opacity=‘0.03’%3E%3Cpath d=‘M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z’/%3E%3C/g%3E%3C/g%3E%3C/svg%3E”);
+pointer-events:none;
+}
+.header::after {
+content:’’;
+position:absolute; bottom:0; right:50%; transform:translateX(50%);
+width:160px; height:3px;
+background: linear-gradient(90deg, transparent, var(–gold), transparent);
+}
+.school-emblem {
+width:64px; height:64px;
+background: linear-gradient(135deg, rgba(201,168,76,0.2), rgba(201,168,76,0.05));
+border: 2px solid rgba(201,168,76,0.3);
+border-radius: 50%;
+display: flex; align-items:center; justify-content:center;
+font-size: 28px;
+margin: 0 auto 14px;
+}
+.header h1 {
+font-family: ‘Tajawal’, sans-serif;
+font-size: clamp(18px, 3.5vw, 30px);
+font-weight: 900;
+background: linear-gradient(135deg, var(–gold-light), var(–gold), var(–gold-dark));
+-webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+line-height: 1.4; margin-bottom: 6px;
+}
+.header .sub { font-size: 13px; color: var(–muted); font-family:‘Tajawal’,sans-serif; margin-bottom: 16px; }
+
+.header-meta {
+display: flex; flex-wrap:wrap; justify-content:center; gap:10px;
+}
+.meta-pill {
+background: rgba(255,255,255,0.04);
+border: 1px solid var(–border);
+border-radius: 30px;
+padding: 5px 14px;
+font-size: 12px;
+font-family: ‘Tajawal’, sans-serif;
+display: flex; align-items:center; gap:6px;
+color: var(–text);
+}
+.meta-pill .dot { width:7px;height:7px;border-radius:50%; }
+
+/* ═══ PROGRESS OVERVIEW ═══ */
+.overview {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+gap: 12px;
+margin-bottom: 28px;
+}
+.ov-card {
+background: var(–surface);
+border: 1px solid var(–border);
+border-radius: 16px;
+padding: 16px 12px;
+text-align: center;
+}
+.ov-card .ov-val {
+font-family: ‘Tajawal’, sans-serif;
+font-size: 26px; font-weight: 900;
+}
+.ov-card .ov-label { font-size:11px; color:var(–muted); margin-top:3px; font-family:‘Tajawal’,sans-serif; }
+
+/* ═══ SECTION TITLES ═══ */
+.sec-title {
+display:flex; align-items:center; gap:10px;
+margin: 28px 0 16px;
+}
+.sec-title .ico {
+width:36px;height:36px; border-radius:10px;
+display:flex;align-items:center;justify-content:center; font-size:17px; flex-shrink:0;
+}
+.sec-title h2 { font-family:‘Tajawal’,sans-serif; font-size:17px; font-weight:800; }
+.sec-title .ln { flex:1; height:1px; background:var(–border); }
+
+/* ═══ ACTION CARD ═══ */
+.a-card {
+background: var(–surface);
+border: 1px solid var(–border);
+border-radius: 20px;
+margin-bottom: 16px;
+overflow: hidden;
+transition: box-shadow 0.3s;
+}
+.a-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.35); }
+
+.a-card-top {
+display: flex;
+align-items: center;
+gap: 14px;
+padding: 16px 20px;
+cursor: pointer;
+user-select: none;
+}
+.a-icon {
+width:46px;height:46px; border-radius:13px;
+display:flex;align-items:center;justify-content:center;
+font-size:21px; flex-shrink:0;
+}
+.a-info { flex:1; min-width:0; }
+.a-title { font-family:‘Tajawal’,sans-serif; font-size:15px; font-weight:700; margin-bottom:6px; }
+.a-score-row { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.a-score { font-family:‘Tajawal’,sans-serif; font-size:20px; font-weight:900; }
+.a-track { flex:1; min-width:80px; height:6px; background:rgba(255,255,255,0.07); border-radius:10px; overflow:hidden; }
+.a-fill { height:100%; border-radius:10px; transition: width 1.2s cubic-bezier(.4,0,.2,1); }
+.a-target { font-size:11px; padding:2px 9px; border-radius:20px; font-family:‘Tajawal’,sans-serif; font-weight:700; white-space:nowrap; }
+
+/* improvement indicator */
+.improvement-badge {
+display:flex; align-items:center; gap:4px;
+font-size:12px; font-family:‘Tajawal’,sans-serif; font-weight:700;
+padding:3px 10px; border-radius:20px;
+white-space:nowrap;
+}
+
+/* right side controls */
+.a-controls { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+.toggle-chevron {
+width:28px;height:28px; border-radius:50%;
+background:rgba(255,255,255,0.04);
+border:1px solid var(–border2);
+display:flex;align-items:center;justify-content:center;
+color:var(–muted); font-size:11px;
+transition:all 0.3s; cursor:pointer;
+flex-shrink:0;
+}
+.a-card.open .toggle-chevron { transform:rotate(180deg); color:var(–gold); }
+
+/* ═══ CARD BODY ═══ */
+.a-body {
+display:none;
+border-top:1px solid var(–border2);
+padding:0 20px 20px;
+}
+.a-card.open .a-body { display:block; }
+
+.actions-section { margin-top:16px; }
+.actions-section h4 {
+font-size:11px; text-transform:uppercase; letter-spacing:1px;
+color:var(–muted); font-family:‘Tajawal’,sans-serif; font-weight:700;
+margin-bottom:10px;
+}
+
+/* ═══ TASK ROWS ═══ */
+.task-row {
+display:flex; align-items:flex-start; gap:10px;
+padding:10px 0;
+border-bottom:1px solid rgba(255,255,255,0.03);
+transition: background 0.2s;
+}
+.task-row:last-child { border-bottom:none; }
+
+/* Custom checkbox */
+.task-check {
+width:22px;height:22px; border-radius:7px;
+border:2px solid var(–border);
+display:flex;align-items:center;justify-content:center;
+cursor:pointer; flex-shrink:0; margin-top:1px;
+transition:all 0.25s; position:relative;
+background: transparent;
+}
+.task-check:hover { border-color:var(–gold); }
+.task-check.done {
+background: linear-gradient(135deg, #3DBF7A, #2A9960);
+border-color: #3DBF7A;
+}
+.task-check.done::after {
+content:‘✓’; color:#fff; font-size:13px; font-weight:900;
+}
+
+.task-text {
+flex:1; font-size:13px; line-height:1.65;
+font-family:‘Cairo’,sans-serif; color:var(–text);
+transition: color 0.25s;
+}
+.task-text.done-text {
+color:var(–muted);
+text-decoration: line-through;
+text-decoration-color: rgba(61,191,122,0.4);
+}
+
+/* Status toggle */
+.status-btn {
+font-size:11px; padding:3px 10px; border-radius:20px;
+border:1px solid; cursor:pointer; flex-shrink:0;
+font-family:‘Tajawal’,sans-serif; font-weight:700;
+transition:all 0.25s; white-space:nowrap;
+background:transparent;
+}
+.status-btn.pending {
+border-color: rgba(224,122,48,0.4);
+color: var(–orange);
+}
+.status-btn.pending:hover { background:rgba(224,122,48,0.1); }
+.status-btn.done-btn {
+border-color: rgba(61,191,122,0.4);
+color: var(–green);
+background: rgba(61,191,122,0.07);
+}
+
+/* Phase pills */
+.phases { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.phase-pill {
+font-size:11px; padding:4px 12px; border-radius:20px;
+border:1px solid; font-family:‘Tajawal’,sans-serif; font-weight:600;
+}
+.ph1 { border-color:rgba(217,79,79,0.35); color:var(–red); background:rgba(217,79,79,0.07); }
+.ph2 { border-color:rgba(201,168,76,0.35); color:var(–gold); background:rgba(201,168,76,0.07); }
+.ph3 { border-color:rgba(61,191,122,0.35); color:var(–green); background:rgba(61,191,122,0.07); }
+
+/* Card progress footer */
+.card-footer {
+margin-top:14px;
+background:var(–surface2);
+border-radius:12px;
+padding:10px 14px;
+display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+}
+.card-progress-bar {
+flex:1; min-width:100px;
+height:8px; background:rgba(255,255,255,0.06);
+border-radius:10px; overflow:hidden;
+}
+.card-progress-fill {
+height:100%; border-radius:10px;
+background: linear-gradient(90deg, var(–green), #80EFB0);
+transition: width 0.6s ease;
+}
+.card-progress-label {
+font-size:12px; color:var(–muted);
+font-family:‘Tajawal’,sans-serif;
+white-space:nowrap;
+}
+.card-progress-pct {
+font-size:14px; font-weight:800;
+font-family:‘Tajawal’,sans-serif;
+color:var(–green); white-space:nowrap;
+}
+
+/* ═══ OVERALL TRACKER ═══ */
+.global-tracker {
+background: linear-gradient(135deg, var(–surface), var(–surface2));
+border:1px solid var(–border); border-radius:20px;
+padding:22px 24px; margin-bottom:28px;
+position:relative; overflow:hidden;
+}
+.global-tracker::before {
+content:’’; position:absolute; top:0;left:0;right:0;
+height:3px;
+background: linear-gradient(90deg, var(–gold-dark), var(–gold), var(–teal));
+}
+.gt-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; flex-wrap:wrap; gap:10px; }
+.gt-title { font-family:‘Tajawal’,sans-serif; font-size:15px; font-weight:700; }
+.gt-pct { font-family:‘Tajawal’,sans-serif; font-size:32px; font-weight:900; color:var(–gold); }
+.gt-bar { height:10px; background:rgba(255,255,255,0.06); border-radius:10px; overflow:hidden; margin-bottom:10px; }
+.gt-fill { height:100%; border-radius:10px; background:linear-gradient(90deg,var(–gold-dark),var(–gold),var(–teal)); transition:width 0.8s ease; }
+.gt-sub { font-size:12px; color:var(–muted); font-family:‘Tajawal’,sans-serif; }
+
+/* ═══ COLOR THEMES PER CARD ═══ */
+.theme-red .a-icon { background:rgba(217,79,79,0.12); }
+.theme-red .a-score { color:var(–red); }
+.theme-red .a-fill { background:linear-gradient(90deg,var(–red),#FF8888); }
+.theme-red .a-target { background:rgba(217,79,79,0.1); color:var(–red); border:1px solid rgba(217,79,79,0.3); }
+.theme-red .improvement-badge { background:rgba(217,79,79,0.1); color:var(–red); border:1px solid rgba(217,79,79,0.25); }
+.theme-red .task-check:hover { border-color:var(–red); }
+
+.theme-orange .a-icon { background:rgba(217,122,53,0.12); }
+.theme-orange .a-score { color:var(–orange); }
+.theme-orange .a-fill { background:linear-gradient(90deg,var(–orange),#FFBB70); }
+.theme-orange .a-target { background:rgba(217,122,53,0.1); color:var(–orange); border:1px solid rgba(217,122,53,0.3); }
+.theme-orange .improvement-badge { background:rgba(217,122,53,0.1); color:var(–orange); border:1px solid rgba(217,122,53,0.25); }
+
+.theme-gold .a-icon { background:rgba(201,168,76,0.12); }
+.theme-gold .a-score { color:var(–gold); }
+.theme-gold .a-fill { background:linear-gradient(90deg,var(–gold-dark),var(–gold)); }
+.theme-gold .a-target { background:rgba(201,168,76,0.1); color:var(–gold); border:1px solid rgba(201,168,76,0.3); }
+.theme-gold .improvement-badge { background:rgba(201,168,76,0.1); color:var(–gold); border:1px solid rgba(201,168,76,0.25); }
+
+/* ═══ FOOTER ═══ */
+.footer {
+text-align:center; padding:24px 0;
+border-top:1px solid var(–border);
+margin-top:40px; color:var(–muted);
+font-size:12px; font-family:‘Tajawal’,sans-serif; line-height:2;
+}
+.footer strong { color:var(–gold); }
+
+/* responsive */
+@media(max-width:600px){
+.overview { grid-template-columns:repeat(2,1fr); }
+.a-controls { gap:6px; }
+}
+
+/* animations */
+@keyframes fadeUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+.fade { opacity:0; animation: fadeUp 0.5s ease forwards; }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+
+<!-- HEADER -->
+
+<div class="header fade" style="animation-delay:.05s">
+  <div class="school-emblem">🏫</div>
+  <h1>خطة العلاج الجذري المستدام<br>لنقاط الضعف المرصودة</h1>
+  <p class="sub">مبنية على تحليل بيانات استجابات الطالبات • الفصل الثاني 1447هـ</p>
+  <div class="header-meta">
+    <div class="meta-pill"><span class="dot" style="background:#C9A84C"></span>الثانوية الأولى بجازان</div>
+    <div class="meta-pill"><span class="dot" style="background:#2ABFBF"></span>إشراف المديرة: هبه صم</div>
+    <div class="meta-pill"><span class="dot" style="background:#3DBF7A"></span>إعداد: نعمه عسيري</div>
+    <div class="meta-pill"><span class="dot" style="background:#D94F4F"></span>وزارة التعليم</div>
+  </div>
+</div>
+
+<!-- GLOBAL TRACKER -->
+
+<div class="global-tracker fade" style="animation-delay:.1s" id="globalTracker">
+  <div class="gt-top">
+    <div>
+      <div class="gt-title">📊 نسبة الإنجاز الكلية للخطة</div>
+      <div class="gt-sub" id="globalSub">جارٍ الحساب...</div>
+    </div>
+    <div class="gt-pct" id="globalPct">0%</div>
+  </div>
+  <div class="gt-bar"><div class="gt-fill" id="globalFill" style="width:0%"></div></div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;">
+    <span style="font-size:12px;color:var(--green);font-family:'Tajawal',sans-serif" id="doneCount">✓ 0 مهمة منجزة</span>
+    <span style="font-size:12px;color:var(--orange);font-family:'Tajawal',sans-serif" id="pendingCount">◷ 0 مهمة معلقة</span>
+    <span style="font-size:12px;color:var(--muted);font-family:'Tajawal',sans-serif" id="totalCount">▫ 0 إجمالي المهام</span>
+  </div>
+</div>
+
+<!-- OVERVIEW STATS -->
+
+<div class="overview fade" style="animation-delay:.14s">
+  <div class="ov-card"><div class="ov-val" style="color:var(--red)">69%</div><div class="ov-label">أدنى مؤشر</div></div>
+  <div class="ov-card"><div class="ov-val" style="color:var(--gold)">8</div><div class="ov-label">نقاط تحتاج علاجاً</div></div>
+  <div class="ov-card"><div class="ov-val" style="color:var(--teal)">12</div><div class="ov-label">أسبوعاً للتنفيذ</div></div>
+  <div class="ov-card"><div class="ov-val" style="color:var(--green)">+19%</div><div class="ov-label">أعلى تحسن مستهدف</div></div>
+  <div class="ov-card"><div class="ov-val" style="color:var(--blue)">93%</div><div class="ov-label">الهدف الأعلى</div></div>
+</div>
+
+<!-- ═══ SECTION 1: CRITICAL ═══ -->
+
+<div class="sec-title fade" style="animation-delay:.18s">
+  <div class="ico" style="background:rgba(217,79,79,0.12)">🔴</div>
+  <h2 style="color:var(--red)">نقاط الضعف الحرجة — تدخل فوري</h2>
+  <div class="ln"></div>
+</div>
+
+<!-- ─── CARD: بيئة الفصل ─── -->
+
+<div class="a-card theme-red fade" style="animation-delay:.2s" id="card-0">
+  <div class="a-card-top" onclick="toggleCard('card-0')">
+    <div class="a-icon">🌡️</div>
+    <div class="a-info">
+      <div class="a-title">بيئة الفصل — الحرارة والتهوية</div>
+      <div class="a-score-row">
+        <span class="a-score">69%</span>
+        <div class="a-track"><div class="a-fill" style="width:69%"></div></div>
+        <span class="a-target">الهدف: 88%</span>
+        <span class="improvement-badge">⬆ +19% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls">
+      <div class="toggle-chevron">▼</div>
+    </div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>⚡ إجراءات فورية (أسبوع 1-2)</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">رفع طلب رسمي موثق للإدارة لصيانة أجهزة التكييف وفحص التهوية</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">توثيق قراءات الحرارة يومياً لدعم الطلب بالأدلة الموضوعية</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">توزيع مهمة "سفيرة بيئة الفصل" بالتناوب بين الطالبات</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تعليق لوحة "مقياس راحة اليوم" التفاعلية داخل الفصل</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="actions-section">
+      <h4>🌱 حلول مستدامة (شهر 1-3)</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إشراك لجنة أمهات في متابعة بيئة الفصل كشراكة مجتمعية</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تطبيق "بروتوكول الفصل المريح": تهوية 5 دقائق كل 45 دقيقة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">توثيق التحسن كمؤشر قابل للقياس وتقديمه في التقرير الميداني</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 1: توثيق وإبلاغ</span>
+      <span class="phase-pill ph2">أسبوع 3: بروتوكول يومي</span>
+      <span class="phase-pill ph3">شهر 2: تقييم ورفع تقرير</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: الأنشطة البدنية ─── -->
+
+<div class="a-card theme-red fade" style="animation-delay:.22s" id="card-1">
+  <div class="a-card-top" onclick="toggleCard('card-1')">
+    <div class="a-icon">🏃‍♀️</div>
+    <div class="a-info">
+      <div class="a-title">الأنشطة البدنية</div>
+      <div class="a-score-row">
+        <span class="a-score">74%</span>
+        <div class="a-track"><div class="a-fill" style="width:74%"></div></div>
+        <span class="a-target">الهدف: 90%</span>
+        <span class="improvement-badge">⬆ +16% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>⚡ إجراءات فورية</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">دمج "دقيقتا النشاط" في بداية كل حصة (تمدد وتنشيط)</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تنظيم مسابقة "النشاط اليومي" للمتابعة الأسبوعية بين الصفوف</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">التنسيق مع معلمة التربية البدنية لأنشطة مشتركة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="actions-section">
+      <h4>🌱 حلول مستدامة</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إطلاق بطولة صفية للأنشطة البدنية التعليمية مرة شهرياً</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تقديم مقترح رسمي لبرنامج "الاستراحة النشيطة" للإدارة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 1: دقيقتا النشاط</span>
+      <span class="phase-pill ph2">أسبوع 4: مسابقة الصفوف</span>
+      <span class="phase-pill ph3">شهر 2: بطولة شهرية</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: التغذية ─── -->
+
+<div class="a-card theme-red fade" style="animation-delay:.24s" id="card-2">
+  <div class="a-card-top" onclick="toggleCard('card-2')">
+    <div class="a-icon">🥗</div>
+    <div class="a-info">
+      <div class="a-title">التغذية الصحية</div>
+      <div class="a-score-row">
+        <span class="a-score">76%</span>
+        <div class="a-track"><div class="a-fill" style="width:76%"></div></div>
+        <span class="a-target">الهدف: 90%</span>
+        <span class="improvement-badge">⬆ +14% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>⚡ إجراءات فورية</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إرسال نشرة توعوية أسبوعية للأمهات عبر الواتساب حول التغذية السليمة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تعليق لوحة "هرم الغذاء الصحي" في الفصل والممرات</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إنشاء "مسابقة وجبتي الصحية" الأسبوعية مع تصويت الطالبات</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="actions-section">
+      <h4>🌱 حلول مستدامة</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تنظيم يوم التغذية الصحي السنوي بمشاركة الأمهات والمرشدة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">ربط مبادرة التغذية بالصحة المدرسية وتوثيقها في سجل المدرسة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 1: نشرة الأمهات</span>
+      <span class="phase-pill ph2">أسبوع 3: مسابقة الوجبات</span>
+      <span class="phase-pill ph3">شهر 2: يوم الأسرة الصحي</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: التطوع ─── -->
+
+<div class="a-card theme-orange fade" style="animation-delay:.26s" id="card-3">
+  <div class="a-card-top" onclick="toggleCard('card-3')">
+    <div class="a-icon">🤝</div>
+    <div class="a-info">
+      <div class="a-title">التطوع والمشاركة المجتمعية</div>
+      <div class="a-score-row">
+        <span class="a-score">78%</span>
+        <div class="a-track"><div class="a-fill" style="width:78%"></div></div>
+        <span class="a-target">الهدف: 92%</span>
+        <span class="improvement-badge">⬆ +14% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>⚡ إجراءات فورية</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إنشاء نادي التطوع المدرسي وتحديد مشرفة من هيئة التدريس</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">ربط ساعات التطوع بنظام التقدير والإنجاز داخل المدرسة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إعداد قائمة فرص تطوعية مناسبة لسن الطالبات وتوزيعها</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="actions-section">
+      <h4>🌱 حلول مستدامة</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">التواصل مع منصة إحسان لإتاحة التطوع الرسمي للطالبات</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">توثيق تجارب التطوع في ملف إنجازات الطالبة وسجل المدرسة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 2: تأسيس النادي</span>
+      <span class="phase-pill ph2">أسبوع 5: أول نشاط</span>
+      <span class="phase-pill ph3">شهر 3: شراكة إحسان</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SECTION 2: MEDIUM ═══ -->
+
+<div class="sec-title fade" style="animation-delay:.28s">
+  <div class="ico" style="background:rgba(201,168,76,0.12)">👍</div>
+  <h2 style="color:var(--gold)">نقاط متوسطة — تعزيز وتطوير</h2>
+  <div class="ln"></div>
+</div>
+
+<!-- ─── CARD: حل المشكلات ─── -->
+
+<div class="a-card theme-gold fade" style="animation-delay:.3s" id="card-4">
+  <div class="a-card-top" onclick="toggleCard('card-4')">
+    <div class="a-icon">🧩</div>
+    <div class="a-info">
+      <div class="a-title">حل المشكلات والدعم</div>
+      <div class="a-score-row">
+        <span class="a-score">78%</span>
+        <div class="a-track"><div class="a-fill" style="width:78%"></div></div>
+        <span class="a-target">الهدف: 93%</span>
+        <span class="improvement-badge">⬆ +15% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>🔧 استراتيجيات التطوير</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">اعتماد استراتيجية "فكر — شارك — ناقش" في الحصص أسبوعياً</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إنشاء "صندوق المشكلات" الصفي: تودع الطالبات تساؤلاتهن أسبوعياً</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تخصيص جلسة دعم أسبوعية للطالبات التي تحتاج مساندة إضافية</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تفعيل نظام "الطالبة المرشدة" (Peer Support) بين الصفوف</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">فوري: صندوق المشكلات</span>
+      <span class="phase-pill ph2">أسبوع 3: جلسات الدعم</span>
+      <span class="phase-pill ph3">شهر 2: نظام الأقران</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: التخصصات ─── -->
+
+<div class="a-card theme-gold fade" style="animation-delay:.32s" id="card-5">
+  <div class="a-card-top" onclick="toggleCard('card-5')">
+    <div class="a-icon">🎯</div>
+    <div class="a-info">
+      <div class="a-title">الإرشاد للتخصصات المستقبلية</div>
+      <div class="a-score-row">
+        <span class="a-score">79%</span>
+        <div class="a-track"><div class="a-fill" style="width:79%"></div></div>
+        <span class="a-target">الهدف: 93%</span>
+        <span class="improvement-badge">⬆ +14% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>🔧 استراتيجيات التطوير</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تنظيم يوم التوجيه المهني السنوي باستضافة متخصصات من المجتمع</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إنشاء لوحة "أحلامنا المهنية" في ممر المدرسة بمشاركة جميع الصفوف</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تفعيل دور المرشدة الطلابية في الإرشاد المهني دورياً</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">توزيع دليل التخصصات الجامعية وشروط القبول على طالبات الثالث</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 1: لوحة الأحلام</span>
+      <span class="phase-pill ph2">أسبوع 4: دور المرشدة</span>
+      <span class="phase-pill ph3">شهر 3: يوم التوجيه</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: التعبير عن الرأي ─── -->
+
+<div class="a-card theme-gold fade" style="animation-delay:.34s" id="card-6">
+  <div class="a-card-top" onclick="toggleCard('card-6')">
+    <div class="a-icon">🗣️</div>
+    <div class="a-info">
+      <div class="a-title">التعبير عن الرأي بثقة</div>
+      <div class="a-score-row">
+        <span class="a-score">79%</span>
+        <div class="a-track"><div class="a-fill" style="width:79%"></div></div>
+        <span class="a-target">الهدف: 93%</span>
+        <span class="improvement-badge">⬆ +14% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>🔧 استراتيجيات التطوير</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تخصيص "ركن الرأي الحر" في نشرة المدرسة الأسبوعية لكتابات الطالبات</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تفعيل نشاط النقاش الصفي كأسلوب تدريسي في مختلف المواد</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إقامة مسابقة "أفضل خطابة" على مستوى المدرسة مرة في الفصل</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">بناء مناخ صفي آمن عبر تدريب المعلمات على التغذية الراجعة الإيجابية</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">فوري: ركن الرأي الحر</span>
+      <span class="phase-pill ph2">أسبوع 2: النقاش الصفي</span>
+      <span class="phase-pill ph3">شهر 1: مسابقة الخطابة</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── CARD: التعلم الذاتي ─── -->
+
+<div class="a-card theme-gold fade" style="animation-delay:.36s" id="card-7">
+  <div class="a-card-top" onclick="toggleCard('card-7')">
+    <div class="a-icon">📚</div>
+    <div class="a-info">
+      <div class="a-title">التعلم الذاتي</div>
+      <div class="a-score-row">
+        <span class="a-score">80%</span>
+        <div class="a-track"><div class="a-fill" style="width:80%"></div></div>
+        <span class="a-target">الهدف: 93%</span>
+        <span class="improvement-badge">⬆ +13% مستهدف</span>
+      </div>
+    </div>
+    <div class="a-controls"><div class="toggle-chevron">▼</div></div>
+  </div>
+  <div class="a-body">
+    <div class="actions-section">
+      <h4>🔧 استراتيجيات التطوير</h4>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">إنشاء مكتبة رقمية مدرسية بمصادر التعلم الذاتي لجميع المواد</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">تعليم الطالبات تقنية Pomodoro وجداول الدراسة المنظمة</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">منح شارة "المتعلمة المستقلة" شهرياً عبر نظام التحفيز المدرسي</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+      <div class="task-row">
+        <div class="task-check" onclick="toggleTask(this)"></div>
+        <span class="task-text">بناء خطة تعلم شخصية (ILP) مع كل طالبة بإشراف معلمة الفصل</span>
+        <button class="status-btn pending" onclick="toggleStatus(this)">لم يتم</button>
+      </div>
+    </div>
+    <div class="phases">
+      <span class="phase-pill ph1">أسبوع 1: المكتبة الرقمية</span>
+      <span class="phase-pill ph2">أسبوع 3: Pomodoro</span>
+      <span class="phase-pill ph3">شهر 2: خطة ILP</span>
+    </div>
+    <div class="card-footer">
+      <div class="card-progress-bar"><div class="card-progress-fill" style="width:0%"></div></div>
+      <span class="card-progress-pct">0%</span>
+      <span class="card-progress-label">من المهام منجزة</span>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer fade" style="animation-delay:.4s">
+  <strong>إشراف المديرة:</strong> هبه صم &nbsp;|&nbsp; <strong>إعداد:</strong> نعمه عسيري<br>
+  الثانوية الأولى بجازان — وزارة التعليم — الفصل الثاني 1447هـ<br><br>
+  خطة مستدامة مبنية على البيانات • 8 مؤشرات • 12 أسبوعاً • هدف: تجاوز 90% في جميع المؤشرات
+</div>
+
+</div><!-- /wrap -->
+
+<script>
+// ─── Toggle card open/close ───
+function toggleCard(id) {
+  const card = document.getElementById(id);
+  card.classList.toggle('open');
+}
+
+// ─── Toggle individual task checkbox ───
+function toggleTask(el) {
+  el.classList.toggle('done');
+  const row = el.closest('.task-row');
+  const textEl = row.querySelector('.task-text');
+  const btn = row.querySelector('.status-btn');
+
+  if (el.classList.contains('done')) {
+    textEl.classList.add('done-text');
+    btn.classList.remove('pending');
+    btn.classList.add('done-btn');
+    btn.textContent = '✓ تم';
+  } else {
+    textEl.classList.remove('done-text');
+    btn.classList.add('pending');
+    btn.classList.remove('done-btn');
+    btn.textContent = 'لم يتم';
+  }
+  updateCardProgress(el.closest('.a-card'));
+  updateGlobal();
+}
+
+// ─── Toggle status button directly ───
+function toggleStatus(btn) {
+  btn.stopPropagation && btn.stopPropagation();
+  const row = btn.closest('.task-row');
+  const check = row.querySelector('.task-check');
+  const textEl = row.querySelector('.task-text');
+
+  if (btn.classList.contains('pending')) {
+    btn.classList.remove('pending'); btn.classList.add('done-btn');
+    btn.textContent = '✓ تم';
+    check.classList.add('done');
+    textEl.classList.add('done-text');
+  } else {
+    btn.classList.add('pending'); btn.classList.remove('done-btn');
+    btn.textContent = 'لم يتم';
+    check.classList.remove('done');
+    textEl.classList.remove('done-text');
+  }
+  updateCardProgress(btn.closest('.a-card'));
+  updateGlobal();
+}
+
+// ─── Update individual card progress ───
+function updateCardProgress(card) {
+  const tasks = card.querySelectorAll('.task-check');
+  const done = card.querySelectorAll('.task-check.done').length;
+  const pct = tasks.length ? Math.round((done / tasks.length) * 100) : 0;
+
+  const fill = card.querySelector('.card-progress-fill');
+  const pctEl = card.querySelector('.card-progress-pct');
+  if (fill) fill.style.width = pct + '%';
+  if (pctEl) {
+    pctEl.textContent = pct + '%';
+    pctEl.style.color = pct === 100 ? 'var(--gold)' : pct > 50 ? 'var(--teal)' : 'var(--green)';
+  }
+}
+
+// ─── Update global progress ───
+function updateGlobal() {
+  const allTasks = document.querySelectorAll('.task-check');
+  const allDone = document.querySelectorAll('.task-check.done');
+  const total = allTasks.length;
+  const done = allDone.length;
+  const pending = total - done;
+  const pct = total ? Math.round((done / total) * 100) : 0;
+
+  document.getElementById('globalPct').textContent = pct + '%';
+  document.getElementById('globalFill').style.width = pct + '%';
+  document.getElementById('doneCount').textContent = '✓ ' + done + ' مهمة منجزة';
+  document.getElementById('pendingCount').textContent = '◷ ' + pending + ' مهمة معلقة';
+  document.getElementById('totalCount').textContent = '▫ ' + total + ' إجمالي المهام';
+  document.getElementById('globalSub').textContent =
+    pct === 100 ? '🎉 تم إنجاز جميع المهام!' :
+    pct >= 75 ? 'تقدم ممتاز، اقتربتِ من الإنجاز الكامل' :
+    pct >= 50 ? 'نصف الطريق قد قُطع، استمري!' :
+    pct > 0 ? 'بدأت الخطة تتشكل، واصلي العمل' :
+    'ابدئي بوضع علامات الإنجاز على المهام المكتملة';
+}
+
+// ─── Init animations ───
+window.addEventListener('load', () => {
+  // Animate progress bars
+  document.querySelectorAll('.a-fill').forEach(el => {
+    const w = el.style.width;
+    el.style.width = '0';
+    setTimeout(() => { el.style.width = w; }, 400);
+  });
+
+  // Init global count
+  updateGlobal();
+
+  // Stagger fade-ins
+  document.querySelectorAll('.fade').forEach((el, i) => {
+    el.style.animationDelay = (0.05 + i * 0.05) + 's';
+  });
+});
+</script>
+
+</body>
+</html>
